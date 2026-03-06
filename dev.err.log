@@ -1,0 +1,28 @@
+Nova Lite Error: UnrecognizedClientException: The security token included in the request is invalid.
+    at async askNovaLite (src\lib\nova.ts:42:26)
+    at async POST (src\app\api\chat\route.ts:15:23)
+  40 |         });
+  41 |
+> 42 |         const response = await client.send(command);
+     |                          ^
+  43 |         const responseBody = JSON.parse(new TextDecoder().decode(response.body));
+  44 |
+  45 |         return responseBody.output?.message?.content?.[0]?.text {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': [Object]
+}
+Nova Lite Error: UnrecognizedClientException: The security token included in the request is invalid.
+    at async askNovaLite (src\lib\nova.ts:42:26)
+    at async POST (src\app\api\chat\route.ts:15:23)
+  40 |         });
+  41 |
+> 42 |         const response = await client.send(command);
+     |                          ^
+  43 |         const responseBody = JSON.parse(new TextDecoder().decode(response.body));
+  44 |
+  45 |         return responseBody.output?.message?.content?.[0]?.text {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': [Object]
+}
